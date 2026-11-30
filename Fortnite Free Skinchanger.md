@@ -23,7 +23,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/cZPilKfVAWlKqbSnf">
+  <a href="https://share.google/HpsOs09027FsKL7Z5">
     <img src="https://img.shields.io/badge/Download%20Now-00C853?style=for-the-badge&logo=github&labelColor=1A1A1A&color=00C853" alt="Download" />
   </a>
 </div>
@@ -86,7 +86,7 @@ Open Fortnite. Your selected skins will be active in all modes (Creative, Battle
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/cZPilKfVAWlKqbSnf">
+  <a href="https://share.google/HpsOs09027FsKL7Z5">
     <img src="https://img.shields.io/badge/Get%20Started-00C853?style=for-the-badge&logo=github&labelColor=1A1A1A&color=00C853" alt="Download" />
   </a>
 </div>
@@ -191,7 +191,7 @@ Sometimes it takes a moment for the engine to refresh. Simply enter/exit any bui
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/cZPilKfVAWlKqbSnf">
+  <a href="https://share.google/HpsOs09027FsKL7Z5">
     <img src="https://img.shields.io/badge/Try_Now-00C853?style=for-the-badge&logo=github&labelColor=1A1A1A&color=00C853" alt="Download" />
   </a>
 </div>
